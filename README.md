@@ -115,16 +115,7 @@ I'm **Milan** (`@Arron-afk`), a **Software Engineer** and **Hardware Engineer** 
 
 ---
 
-## Repository Structure
 
-```text
-Arron-afk/
-├── README.md          # Main profile page displayed on github.com/Arron-afk
-├── assets/
-│   └── avatar.png     # Executive monogram "M" profile picture (800×800)
-└── docs/
-    └── SETUP.md       # Guide for setting avatar, bio, and updating sections
-```
 
 
 
