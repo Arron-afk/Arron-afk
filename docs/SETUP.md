@@ -28,9 +28,6 @@ Di halaman yang sama (`Settings → Profile`), kamu bisa menambahkan:
 3. **Activity & Metrics:** Blok `github-readme-stats` sudah disiapkan dalam komentar HTML (`<!-- ... -->`) dan bisa diaktifkan setelah ada beberapa repository publik dan riwayat commit.
 4. **Connect:** Hapus tanda komentar HTML pada badge LinkedIn/Email/Portfolio lalu isi tautanmu.
 
-## 4. Banner Otomatis Light & Dark Mode
+## 4. Tampilan Otomatis Light & Dark Mode
 
-`README.md` memakai elemen `<picture>` agar GitHub otomatis menampilkan:
-
-- [`assets/banner-dark.png`](../assets/banner-dark.png) saat pengunjung memakai **Dark mode**.
-- [`assets/banner-light.png`](../assets/banner-light.png) saat pengunjung memakai **Light mode**.
+`README.md` memakai elemen `<picture>` pada typing headline dan ikon `skillicons.dev` agar warna teks dan ikon otomatis menyesuaikan tema GitHub pengunjung (**Dark mode** maupun **Light mode**).

@@ -1,11 +1,6 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
-    <img src="./assets/banner-dark.png" alt="Milan — Software Engineer & Hardware Engineer" width="100%" />
-  </picture>
-
-  <br /><br />
+  <h1>Milan</h1>
+  <p><strong>Software Engineer &amp; Hardware Engineer</strong></p>
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1400&color=D8B76E&center=true&vCenter=true&width=640&height=34&lines=Software+Engineer+%26+Hardware+Engineer;From+circuit+schematics+to+clean+application+code;Focused+on+clarity%2C+structure%2C+and+reliability" />
@@ -107,7 +102,7 @@ flowchart LR
 
 | Project | Track | Summary | Status |
 | :--- | :---: | :--- | :---: |
-| [**Arron-afk**](https://github.com/Arron-afk/Arron-afk) | `Profile` | Structured GitHub profile repository with theme-aware dark/light banners, monogram avatar, and setup guide. | Live |
+| [**Arron-afk**](https://github.com/Arron-afk/Arron-afk) | `Profile` | Clean, structured GitHub profile repository with architecture overview, monogram avatar, and setup guide. | Live |
 | [**Public Repositories**](https://github.com/Arron-afk?tab=repositories) | `Software` / `Hardware` | Upcoming software utilities, web applications, and embedded hardware builds will be published here. | Growing |
 
 <!--
@@ -127,20 +122,16 @@ flowchart LR
 
 ```text
 Arron-afk/
-├── README.md                # Main profile page displayed on github.com/Arron-afk
+├── README.md          # Main profile page displayed on github.com/Arron-afk
 ├── assets/
-│   ├── banner-dark.png      # Dark-mode hero banner (1344×410)
-│   ├── banner-light.png     # Light-mode hero banner (1344×410)
-│   └── avatar.png           # Executive monogram "M" profile picture (800×800)
+│   └── avatar.png     # Executive monogram "M" profile picture (800×800)
 └── docs/
-    └── SETUP.md             # Guide for setting avatar, bio, and updating sections
+    └── SETUP.md       # Guide for setting avatar, bio, and updating sections
 ```
 
 | File | Purpose |
 | :--- | :--- |
 | [`README.md`](./README.md) | Entry point rendered on the GitHub profile overview (supports Light & Dark mode). |
-| [`assets/banner-dark.png`](./assets/banner-dark.png) | Dark-mode banner featuring a matte-black PCB / IC macro visual and typography. |
-| [`assets/banner-light.png`](./assets/banner-light.png) | Light-mode banner featuring a matte-ceramic hardware module and typography. |
 | [`assets/avatar.png`](./assets/avatar.png) | Symmetrical titanium-and-gold **M** monogram ready for GitHub Profile Settings. |
 | [`docs/SETUP.md`](./docs/SETUP.md) | Step-by-step instructions to upload the avatar and maintain this profile. |
 
