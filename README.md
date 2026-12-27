@@ -70,25 +70,36 @@ flowchart LR
 
 <!--
   Customize the icon list below as your stack evolves.
-  Valid slugs: https://skillicons.dev  |  Guide: docs/SETUP.md
+  Valid slugs: https://skillicons.dev  |  Note: keep commas encoded as %2C inside srcset.
+  Guide: docs/SETUP.md
 -->
 
 <div align="center">
+  <p><strong>Software, Web &amp; Data</strong></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,arduino,raspberrypi,linux,git,github,vscode&theme=dark&perline=6" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,arduino,raspberrypi,linux,git,github,vscode&theme=light&perline=6" />
-    <img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,arduino,raspberrypi,linux,git,github,vscode&theme=dark&perline=6" alt="Core Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Cpy%2Cjs%2Cts%2Chtml%2Ccss%2Cnodejs%2Cpostgres&theme=dark&perline=9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Cpy%2Cjs%2Cts%2Chtml%2Ccss%2Cnodejs%2Cpostgres&theme=light&perline=9" />
+    <img src="https://skillicons.dev/icons?i=c%2Ccpp%2Cpy%2Cjs%2Cts%2Chtml%2Ccss%2Cnodejs%2Cpostgres&theme=dark&perline=9" alt="Software, Web & Data Stack" />
   </picture>
 
   <br /><br />
 
-  <p>
-    <img src="https://img.shields.io/badge/PCB_%26_Schematics-1E293B?style=flat-square" alt="PCB & Schematics" />
-    <img src="https://img.shields.io/badge/Embedded_Firmware-1E293B?style=flat-square" alt="Embedded Firmware" />
-    <img src="https://img.shields.io/badge/Hardware_Prototyping-1E293B?style=flat-square" alt="Hardware Prototyping" />
-    <img src="https://img.shields.io/badge/Technical_Documentation-1E293B?style=flat-square" alt="Technical Documentation" />
-  </p>
+  <p><strong>Hardware, Embedded &amp; Workflow</strong></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino%2Craspberrypi%2Ccmake%2Clinux%2Cbash%2Cdocker%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arduino%2Craspberrypi%2Ccmake%2Clinux%2Cbash%2Cdocker%2Cgit%2Cgithub%2Cvscode&theme=light&perline=9" />
+    <img src="https://skillicons.dev/icons?i=arduino%2Craspberrypi%2Ccmake%2Clinux%2Cbash%2Cdocker%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=9" alt="Hardware, Embedded & Workflow Stack" />
+  </picture>
 </div>
+
+<br />
+
+| Hardware &amp; Embedded Area | Tools, Boards &amp; Protocols |
+| :--- | :--- |
+| **Microcontrollers &amp; SBCs** | ![ESP32](https://img.shields.io/badge/ESP32-1E293B?style=flat-square) ![STM32](https://img.shields.io/badge/STM32-1E293B?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-1E293B?style=flat-square&logo=arduino&logoColor=00979D) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-1E293B?style=flat-square&logo=raspberrypi&logoColor=C51A4A) |
+| **PCB &amp; Electronics** | ![KiCad](https://img.shields.io/badge/KiCad-1E293B?style=flat-square&logo=kicad&logoColor=31648C) ![Schematics & PCB](https://img.shields.io/badge/Schematics_%26_PCB-1E293B?style=flat-square) ![SMD Prototyping](https://img.shields.io/badge/SMD_Prototyping-1E293B?style=flat-square) ![Sensors & Actuators](https://img.shields.io/badge/Sensors_%26_Actuators-1E293B?style=flat-square) |
+| **Firmware &amp; Protocols** | ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-1E293B?style=flat-square) ![UART / SPI / I2C](https://img.shields.io/badge/UART_%2F_SPI_%2F_I2C-1E293B?style=flat-square) ![PWM / ADC](https://img.shields.io/badge/PWM_%2F_ADC-1E293B?style=flat-square) ![MQTT](https://img.shields.io/badge/MQTT-1E293B?style=flat-square) |
+| **Lab &amp; Debugging** | ![Multimeter](https://img.shields.io/badge/Multimeter-1E293B?style=flat-square) ![Oscilloscope](https://img.shields.io/badge/Oscilloscope-1E293B?style=flat-square) ![Logic Analyzer](https://img.shields.io/badge/Logic_Analyzer-1E293B?style=flat-square) ![Serial Debug](https://img.shields.io/badge/Serial_Debug-1E293B?style=flat-square) |
 
 ---
 
