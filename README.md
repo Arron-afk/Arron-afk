@@ -150,25 +150,7 @@ Arron-afk/
 
 ## Connect
 
-<div align="center">
-  <a href="https://github.com/Arron-afk">
-    <img src="https://img.shields.io/badge/GitHub-Arron--afk-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Arron-afk?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Browse_All-2C4F6C?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" />
-  </a>
-  <!--
-  &nbsp;
-  <a href="https://linkedin.com/in/your-handle">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:you@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact-A37E32?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  -->
-</div>
+
 
 ---
 
