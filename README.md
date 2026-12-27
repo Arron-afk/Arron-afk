@@ -1,65 +1,125 @@
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+    <img src="./assets/banner-dark.png" alt="Milan — Software Engineer & Hardware Engineer" width="100%" />
+  </picture>
 
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1400&color=D8B76E&center=true&vCenter=true&width=640&height=34&lines=Software+Engineer+%26+Hardware+Engineer;From+circuit+schematics+to+clean+application+code;Focused+on+clarity%2C+structure%2C+and+reliability" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1400&color=2C4F6C&center=true&vCenter=true&width=640&height=34&lines=Software+Engineer+%26+Hardware+Engineer;From+circuit+schematics+to+clean+application+code;Focused+on+clarity%2C+structure%2C+and+reliability" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1400&color=D8B76E&center=true&vCenter=true&width=640&height=34&lines=Software+Engineer+%26+Hardware+Engineer;From+circuit+schematics+to+clean+application+code;Focused+on+clarity%2C+structure%2C+and+reliability" alt="Software Engineer & Hardware Engineer" />
+  </picture>
 
   <p>
-    <img src="https://img.shields.io/badge/Role-Software_%26_Hardware_Engineer-8B7CF6?style=flat-square&labelColor=161B2A" alt="Role: Software & Hardware Engineer" />
-    <img src="https://img.shields.io/badge/Focus-Systems_%26_Embedded-E2C275?style=flat-square&labelColor=161B2A" alt="Focus: Systems & Embedded" />
+    <a href="#overview">Overview</a> &nbsp;·&nbsp;
+    <a href="#engineering-scope">Scope</a> &nbsp;·&nbsp;
+    <a href="#system-perspective">Architecture</a> &nbsp;·&nbsp;
+    <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+    <a href="#projects">Projects</a> &nbsp;·&nbsp;
+    <a href="#repository-structure">Structure</a> &nbsp;·&nbsp;
+    <a href="#connect">Connect</a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Role-Software_%26_Hardware_Engineer-2C4F6C?style=flat-square&labelColor=0F172A" alt="Software & Hardware Engineer" />
+    <img src="https://img.shields.io/badge/Focus-Systems_%26_Embedded-A37E32?style=flat-square&labelColor=0F172A" alt="Systems & Embedded" />
     <a href="https://github.com/Arron-afk?tab=repositories">
-      <img src="https://img.shields.io/badge/GitHub-@Arron--afk-64A9DC?style=flat-square&labelColor=161B2A&logo=github&logoColor=white" alt="GitHub @Arron-afk" />
+      <img src="https://img.shields.io/badge/GitHub-@Arron--afk-334155?style=flat-square&labelColor=0F172A&logo=github&logoColor=white" alt="GitHub @Arron-afk" />
     </a>
   </p>
 </div>
 
 ---
 
-## About Me
+## Overview
 
-Hi, I'm **Milan** (`@Arron-afk`), a **Software Engineer** and **Hardware Engineer** focused on building systems that are clean in code and reliable in hardware.
+I'm **Milan** (`@Arron-afk`), a **Software Engineer** and **Hardware Engineer** focused on building dependable, well-structured systems that connect physical electronics with clean software.
 
-- **Discipline:** Software engineering, embedded systems, and electronic hardware.
-- **Approach:** Clear structure, maintainable architecture, and straightforward documentation.
-- **Goal:** Bridge low-level hardware behavior with practical, well-designed software.
+| Attribute | Summary |
+| :--- | :--- |
+| **Core Discipline** | Software Engineering, Embedded Firmware, and Hardware Design |
+| **Engineering Style** | Clear architecture, minimal complexity, readable code & documentation |
+| **Primary Goal** | Deliver reliable end-to-end systems from hardware layer to user interface |
+| **Public Workspace** | Curating tools, prototypes, and technical documentation on GitHub |
 
 ---
 
-## Engineering Focus
+## Engineering Scope
 
 | Software Engineering | Hardware Engineering |
 | :--- | :--- |
-| Clean, modular application & web development | Embedded systems & microcontroller prototyping |
-| Readable code structure & clear documentation | Electronic circuit design & component integration |
-| Tooling, automation, and system logic | Sensors, actuators, and I/O interfacing |
-| Testing, debugging, and iterative refinement | Hardware–software integration & troubleshooting |
+| Modular application & web interface development | Embedded prototyping & microcontroller integration |
+| Clean code architecture & technical documentation | Circuit fundamentals, wiring & component selection |
+| Automation, tooling, and system logic | Sensors, actuators, and serial/I/O interfacing |
+| Structured debugging, testing & verification | Hardware–software bring-up & signal troubleshooting |
 
 ---
 
-## Skills & Tooling
+## System Perspective
+
+How I approach engineering problems across both disciplines:
+
+```mermaid
+flowchart LR
+    A["Hardware Layer<br/>Circuits · PCB · I/O"] --> B["Firmware Layer<br/>C / C++ · Control · Drivers"]
+    B --> C["Software Layer<br/>Logic · APIs · Tooling"]
+    C --> D["Interface Layer<br/>Web · CLI · Monitoring"]
+```
+
+---
+
+## Tech Stack
 
 <!--
-  Customize the badges below to match your exact languages, boards, and tools.
-  See docs/SETUP.md for quick editing tips.
+  Customize the icon list below as your stack evolves.
+  Valid slugs: https://skillicons.dev  |  Guide: docs/SETUP.md
 -->
 
-| Domain | Stack & Tools |
-| :--- | :--- |
-| **Languages** | ![C](https://img.shields.io/badge/C-1E2438?style=flat-square&logo=c&logoColor=E2C275) ![C++](https://img.shields.io/badge/C%2B%2B-1E2438?style=flat-square&logo=cplusplus&logoColor=8B7CF6) ![Python](https://img.shields.io/badge/Python-1E2438?style=flat-square&logo=python&logoColor=E2C275) ![JavaScript](https://img.shields.io/badge/JavaScript-1E2438?style=flat-square&logo=javascript&logoColor=E2C275) |
-| **Web & Interface** | ![HTML5](https://img.shields.io/badge/HTML5-1E2438?style=flat-square&logo=html5&logoColor=8B7CF6) ![CSS](https://img.shields.io/badge/CSS-1E2438?style=flat-square) ![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-1E2438?style=flat-square) |
-| **Hardware & Embedded** | ![Microcontrollers](https://img.shields.io/badge/Microcontrollers-1E2438?style=flat-square) ![PCB & Schematics](https://img.shields.io/badge/PCB_%26_Schematics-1E2438?style=flat-square) ![Firmware](https://img.shields.io/badge/Firmware-1E2438?style=flat-square) ![Prototyping](https://img.shields.io/badge/Prototyping-1E2438?style=flat-square) |
-| **Workflow & Tools** | ![Git](https://img.shields.io/badge/Git-1E2438?style=flat-square&logo=git&logoColor=E2C275) ![GitHub](https://img.shields.io/badge/GitHub-1E2438?style=flat-square&logo=github&logoColor=F0F4FC) ![Linux](https://img.shields.io/badge/Linux-1E2438?style=flat-square&logo=linux&logoColor=E2C275) |
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,arduino,raspberrypi,linux,git,github,vscode&theme=dark&perline=6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,arduino,raspberrypi,linux,git,github,vscode&theme=light&perline=6" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,arduino,raspberrypi,linux,git,github,vscode&theme=dark&perline=6" alt="Core Tech Stack" />
+  </picture>
+
+  <br /><br />
+
+  <p>
+    <img src="https://img.shields.io/badge/PCB_%26_Schematics-1E293B?style=flat-square" alt="PCB & Schematics" />
+    <img src="https://img.shields.io/badge/Embedded_Firmware-1E293B?style=flat-square" alt="Embedded Firmware" />
+    <img src="https://img.shields.io/badge/Hardware_Prototyping-1E293B?style=flat-square" alt="Hardware Prototyping" />
+    <img src="https://img.shields.io/badge/Technical_Documentation-1E293B?style=flat-square" alt="Technical Documentation" />
+  </p>
+</div>
 
 ---
 
 ## Projects
 
 <!--
-  Add new public repositories as rows in the table below. Example:
-  | [**repo-name**](https://github.com/Arron-afk/repo-name) | `Software` | Short description of what it builds or solves. | Active |
-  | [**board-name**](https://github.com/Arron-afk/board-name) | `Hardware` | Short description of the circuit, PCB, or firmware. | Prototype |
+  Add new public repositories as rows in the table below:
+  | [**project-name**](https://github.com/Arron-afk/project-name) | `Software` | Concise summary of the problem solved and architecture. | Active |
+  | [**board-name**](https://github.com/Arron-afk/board-name) | `Hardware` | Concise summary of the circuit, firmware, or prototype. | Prototype |
 -->
 
-| Project | Track | Description | Status |
+| Project | Track | Summary | Status |
 | :--- | :---: | :--- | :---: |
-| [**Arron-afk**](https://github.com/Arron-afk/Arron-afk) | `Profile` | GitHub profile repository with structured documentation and custom visual assets. | Live |
-| [**All Public Repositories**](https://github.com/Arron-afk?tab=repositories) | `Software` / `Hardware` | Upcoming software tools, web experiments, and hardware builds will be published here. | Growing |
+| [**Arron-afk**](https://github.com/Arron-afk/Arron-afk) | `Profile` | Structured GitHub profile repository with theme-aware dark/light banners, monogram avatar, and setup guide. | Live |
+| [**Public Repositories**](https://github.com/Arron-afk?tab=repositories) | `Software` / `Hardware` | Upcoming software utilities, web applications, and embedded hardware builds will be published here. | Growing |
+
+<!--
+  Optional GitHub Stats (uncomment once you have several public repositories):
+
+## Activity & Metrics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Arron-afk&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=D8B76E&icon_color=9CC6DE" alt="GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arron-afk&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=D8B76E" alt="Top Languages" width="49%" />
+</div>
+-->
 
 ---
 
@@ -67,39 +127,49 @@ Hi, I'm **Milan** (`@Arron-afk`), a **Software Engineer** and **Hardware Enginee
 
 ```text
 Arron-afk/
-├── README.md            # Main profile page displayed on github.com/Arron-afk
+├── README.md                # Main profile page displayed on github.com/Arron-afk
 ├── assets/
-│   ├── banner.png       # Custom hero banner (1280×380)
-│   ├── avatar.png       # Square profile picture ready for GitHub Settings (640×640)
-│   └── character.png    # Original transparent portrait source
+│   ├── banner-dark.png      # Dark-mode hero banner (1344×410)
+│   ├── banner-light.png     # Light-mode hero banner (1344×410)
+│   └── avatar.png           # Executive monogram "M" profile picture (800×800)
 └── docs/
-    └── SETUP.md         # Guide for setting the avatar and customizing this profile
+    └── SETUP.md             # Guide for setting avatar, bio, and updating sections
 ```
 
-| Path | Purpose |
+| File | Purpose |
 | :--- | :--- |
-| [`README.md`](./README.md) | Entry point rendered automatically on the GitHub profile overview. |
-| [`assets/banner.png`](./assets/banner.png) | Header visual combining the Software & Hardware theme with the profile portrait. |
-| [`assets/avatar.png`](./assets/avatar.png) | Cropped and framed square avatar designed for GitHub's circular profile photo. |
-| [`assets/character.png`](./assets/character.png) | Unmodified transparent cutout kept for future banner or asset updates. |
-| [`docs/SETUP.md`](./docs/SETUP.md) | Step-by-step notes for updating the GitHub photo, stack, projects, and links. |
+| [`README.md`](./README.md) | Entry point rendered on the GitHub profile overview (supports Light & Dark mode). |
+| [`assets/banner-dark.png`](./assets/banner-dark.png) | Dark-mode banner featuring a matte-black PCB / IC macro visual and typography. |
+| [`assets/banner-light.png`](./assets/banner-light.png) | Light-mode banner featuring a matte-ceramic hardware module and typography. |
+| [`assets/avatar.png`](./assets/avatar.png) | Symmetrical titanium-and-gold **M** monogram ready for GitHub Profile Settings. |
+| [`docs/SETUP.md`](./docs/SETUP.md) | Step-by-step instructions to upload the avatar and maintain this profile. |
 
 ---
 
 ## Connect
 
-- **GitHub:** [@Arron-afk](https://github.com/Arron-afk)
-- **Repositories:** [github.com/Arron-afk?tab=repositories](https://github.com/Arron-afk?tab=repositories)
-
-<!--
-  Uncomment and fill in any additional links you want visible publicly:
-- **Portfolio:** [your-site.com](https://your-site.com)
-- **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com/in/your-handle)
-- **Email:** you@example.com
--->
+<div align="center">
+  <a href="https://github.com/Arron-afk">
+    <img src="https://img.shields.io/badge/GitHub-Arron--afk-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Arron-afk?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Browse_All-2C4F6C?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" />
+  </a>
+  <!--
+  &nbsp;
+  <a href="https://linkedin.com/in/your-handle">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:you@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact-A37E32?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  -->
+</div>
 
 ---
 
 <div align="center">
-  <sub>Structured for clarity · Built with code &amp; circuits</sub>
+  <sub><i>"Simplicity is prerequisite for reliability."</i> — Edsger W. Dijkstra</sub>
 </div>
