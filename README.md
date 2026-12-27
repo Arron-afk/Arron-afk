@@ -11,7 +11,6 @@
   <p>
     <a href="#overview">Overview</a> &nbsp;·&nbsp;
     <a href="#engineering-scope">Scope</a> &nbsp;·&nbsp;
-    <a href="#system-perspective">Architecture</a> &nbsp;·&nbsp;
     <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
     <a href="#projects">Projects</a> &nbsp;·&nbsp;
     <a href="#repository-structure">Structure</a> &nbsp;·&nbsp;
@@ -50,19 +49,6 @@ I'm **Milan** (`@Arron-afk`), a **Software Engineer** and **Hardware Engineer** 
 | Clean code architecture & technical documentation | Circuit fundamentals, wiring & component selection |
 | Automation, tooling, and system logic | Sensors, actuators, and serial/I/O interfacing |
 | Structured debugging, testing & verification | Hardware–software bring-up & signal troubleshooting |
-
----
-
-## System Perspective
-
-How I approach engineering problems across both disciplines:
-
-```mermaid
-flowchart LR
-    A["Hardware Layer<br/>Circuits · PCB · I/O"] --> B["Firmware Layer<br/>C / C++ · Control · Drivers"]
-    B --> C["Software Layer<br/>Logic · APIs · Tooling"]
-    C --> D["Interface Layer<br/>Web · CLI · Monitoring"]
-```
 
 ---
 
@@ -113,7 +99,7 @@ flowchart LR
 
 | Project | Track | Summary | Status |
 | :--- | :---: | :--- | :---: |
-| [**Arron-afk**](https://github.com/Arron-afk/Arron-afk) | `Profile` | Clean, structured GitHub profile repository with architecture overview, monogram avatar, and setup guide. | Live |
+| [**Arron-afk**](https://github.com/Arron-afk/Arron-afk) | `Profile` | Clean, structured GitHub profile repository with monogram avatar and setup guide. | Live |
 | [**Public Repositories**](https://github.com/Arron-afk?tab=repositories) | `Software` / `Hardware` | Upcoming software utilities, web applications, and embedded hardware builds will be published here. | Growing |
 
 <!--
@@ -140,12 +126,35 @@ Arron-afk/
     └── SETUP.md       # Guide for setting avatar, bio, and updating sections
 ```
 
+| File | Purpose |
+| :--- | :--- |
+| [`README.md`](./README.md) | Entry point rendered on the GitHub profile overview (supports Light & Dark mode). |
+| [`assets/avatar.png`](./assets/avatar.png) | Symmetrical titanium-and-gold **M** monogram ready for GitHub Profile Settings. |
+| [`docs/SETUP.md`](./docs/SETUP.md) | Step-by-step instructions to upload the avatar and maintain this profile. |
 
 ---
 
 ## Connect
 
-
+<div align="center">
+  <a href="https://github.com/Arron-afk">
+    <img src="https://img.shields.io/badge/GitHub-Arron--afk-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Arron-afk?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Browse_All-2C4F6C?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" />
+  </a>
+  <!--
+  &nbsp;
+  <a href="https://linkedin.com/in/your-handle">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:you@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact-A37E32?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  -->
+</div>
 
 ---
 
