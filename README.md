@@ -1,16 +1,4 @@
-<div align="center">
-  <img src="./assets/banner.png" alt="Milan — Software Engineer & Hardware Engineer" width="100%" />
 
-  <br />
-
-  <p>
-    <a href="#about-me">About</a> &nbsp;·&nbsp;
-    <a href="#engineering-focus">Focus Areas</a> &nbsp;·&nbsp;
-    <a href="#skills--tooling">Skills &amp; Tooling</a> &nbsp;·&nbsp;
-    <a href="#projects">Projects</a> &nbsp;·&nbsp;
-    <a href="#repository-structure">Structure</a> &nbsp;·&nbsp;
-    <a href="#connect">Connect</a>
-  </p>
 
   <p>
     <img src="https://img.shields.io/badge/Role-Software_%26_Hardware_Engineer-8B7CF6?style=flat-square&labelColor=161B2A" alt="Role: Software & Hardware Engineer" />
