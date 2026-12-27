@@ -126,11 +126,7 @@ Arron-afk/
     └── SETUP.md       # Guide for setting avatar, bio, and updating sections
 ```
 
-| File | Purpose |
-| :--- | :--- |
-| [`README.md`](./README.md) | Entry point rendered on the GitHub profile overview (supports Light & Dark mode). |
-| [`assets/avatar.png`](./assets/avatar.png) | Symmetrical titanium-and-gold **M** monogram ready for GitHub Profile Settings. |
-| [`docs/SETUP.md`](./docs/SETUP.md) | Step-by-step instructions to upload the avatar and maintain this profile. |
+
 
 ---
 
